@@ -6,8 +6,6 @@ public class Main
     {
         Scanner scanner = new Scanner(System.in);
 
-        int[][] mat = new int[100][100];
-
         System.out.print("Order of matrix: ");
         int n = scanner.nextInt();
 
@@ -16,6 +14,8 @@ public class Main
             System.out.print("Invalid Order!");
             System.exit(1);
         }
+
+        int[][] mat = new int[n][n];
 
         System.out.print("Elements of matrix: ");
         for(int i = 0; i < n; i++)
@@ -28,7 +28,7 @@ public class Main
 
         int k = n - 1;
         int sum = 0;
-        
+
         System.out.print("Non Principal Diagonal Elements: ");               
         for(int i = 0; i < n; i++)
         {
