@@ -27,11 +27,8 @@ public class Main
         }
 
         int k = n - 1;
-        int counter = 0;
         int sum = 0;
-
-        int[] nonprin = new int[100];
-
+        
         System.out.print("Non Principal Diagonal Elements: ");               
         for(int i = 0; i < n; i++)
         {
