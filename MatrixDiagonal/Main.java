@@ -11,6 +11,12 @@ public class Main
         System.out.print("Order of matrix: ");
         int n = scanner.nextInt();
 
+        if(n < 1)
+        {
+            System.out.print("Invalid Order!");
+            System.exit(1);
+        }
+
         System.out.print("Elements of matrix: ");
         for(int i = 0; i < n; i++)
         {
@@ -26,23 +32,18 @@ public class Main
 
         int[] nonprin = new int[100];
 
+        System.out.print("Non Principal Diagonal Elements: ");               
         for(int i = 0; i < n; i++)
         {
             for(int j = 0; j < n; j++)
             {
                 if(j == k)
                 {
-                    nonprin[counter] = mat[i][j];
-                    counter++;                   
-                    sum += mat[i][j];                    
+                    System.out.printf("%d ",mat[i][j]); 
+                    sum += mat[i][j];              
                     k--;
                 }
             }
-        }
-
-        for(int i = 0; i < counter; i++)
-        {
-            System.out.printf("%d ",nonprin[i]);
         }
 
         System.out.println();
