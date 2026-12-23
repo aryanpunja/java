@@ -1,6 +1,6 @@
 # Java Programs
 
-A collection of Java programs. Each program is in its own folder, in a file named `Main.java`.
+A collection of Java programs. Programs are grouped by concept. Each one is in its own folder, in a file named `Main.java`.
 
 ## Run a program
 
