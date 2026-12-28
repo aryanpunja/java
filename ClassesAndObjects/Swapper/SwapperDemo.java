@@ -20,7 +20,7 @@ class Swapper
         this.y = y;
     }
 
-    void Swap()
+    void swap()
     {
         int temp = x;
         x = y;
@@ -28,7 +28,7 @@ class Swapper
     }
 }
 
-public class Main
+public class SwapperDemo
 {
     public static void main(String[] args)
     {
@@ -41,7 +41,7 @@ public class Main
         int y = sc.nextInt();
 
         Swapper Swap = new Swapper(x, y);
-        Swap.Swap();
+        Swap.swap();
 
         System.out.printf("x = %d and y = %d",Swap.getX(),Swap.getY());
 
