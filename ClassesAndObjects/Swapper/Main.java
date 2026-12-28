@@ -4,12 +4,6 @@ class Swapper
 {
     int x, y;
 
-    Swapper(int x, int y)
-    {
-        this.x = x;
-        this.y = y;
-    }
-
     int getX()
     {
         return x;
@@ -20,7 +14,13 @@ class Swapper
         return y;
     }
 
-    void swap()
+    Swapper(int x, int y)
+    {
+        this.x = x;
+        this.y = y;
+    }
+
+    void Swap()
     {
         int temp = x;
         x = y;
@@ -40,10 +40,10 @@ public class Main
         System.out.print("y: ");
         int y = sc.nextInt();
 
-        Swapper s = new Swapper(x, y);
-        s.swap();
+        Swapper Swap = new Swapper(x, y);
+        Swap.Swap();
 
-        System.out.println("x = " + s.getX() + ", y = " + s.getY());
+        System.out.printf("x = %d and y = %d",Swap.getX(),Swap.getY());
 
         sc.close();
     }
